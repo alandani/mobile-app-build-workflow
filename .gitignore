@@ -1,0 +1,6 @@
+# Real project runs and local setup stay out of the repo
+projects/
+private/
+.env
+*.env
+.DS_Store
